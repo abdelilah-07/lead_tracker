@@ -1,0 +1,109 @@
+/* ========== Base Styles ========== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+    background-color: #f1f3f4; /* Chrome's light background */
+    color: #202124; /* Google’s neutral dark text */
+    min-width: 420px;
+}
+
+/* ========== Input Field ========== */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    box-sizing: border-box;
+    border: 1.5px solid #dadce0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background-color: #fff;
+    transition: all 0.2s ease;
+    margin-bottom: 12px;
+}
+
+input:focus {
+    border-color: #1a73e8; /* Google blue */
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+/* ========== Buttons ========== */
+button {
+    background: #1a73e8; /* Chrome blue */
+    color: #fff;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-right: 6px;
+    box-shadow: 0 1px 3px rgba(60, 64, 67, 0.3);
+}
+
+button:hover {
+    background: #1765cc;
+    box-shadow: 0 2px 6px rgba(60, 64, 67, 0.3);
+}
+
+/* ========== Delete Button (Outlined Style) ========== */
+#delete-btn {
+    background: transparent;
+    color: #1a73e8;
+    border: 1.5px solid #1a73e8;
+    box-shadow: none;
+}
+
+#delete-btn:hover {
+    background: rgba(26, 115, 232, 0.1);
+}
+
+/* ========== List Styles ========== */
+ul {
+    margin-top: 25px;
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    background: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 2px rgba(60, 64, 67, 0.15);
+    transition: all 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(60, 64, 67, 0.2);
+}
+
+/* ========== Links ========== */
+a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 500;
+    word-break: break-all;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========== Animation (optional) ========== */
+li {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(3px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
